@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6; 
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+    max-width: 700px; /* Sedikit lebih lebar */
+    width: 100%;
+    padding: 40px; /* Padding lebih besar */
+}
+
+.profile-header {
+    text-align: center;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+.profile-header h1 {
+    font-size: 2.8em;
+    color: #3498db; /* Aksen biru GitHub */
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+.title {
+    font-size: 1.2em;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.6em;
+    border-left: 5px solid #3498db;
+    padding-left: 12px;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+/* Keahlian */
+.skill-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list li {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.skill-list i {
+    margin-right: 8px;
+    color: #3498db;
+}
+
+/* Tautan Sosial */
+.social-links {
+    list-style: none;
+    padding: 0;
+}
+
+.social-links li {
+    margin-bottom: 12px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #3498db;
+}
+
+.social-links i {
+    margin-right: 15px;
+    width: 25px;
+    text-align: center;
+    color: #3498db; 
+    font-size: 1.4em;
+}
+
+.footer {
+    text-align: center;
+    padding-top: 25px;
+    border-top: 1px solid #e9ecef;
+    margin-top: 40px;
+    color: #888;
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    .profile-header h1 {
+        font-size: 2.2em;
+    }
+    h2 {
+        font-size: 1.4em;
+    }
+}
